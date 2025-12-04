@@ -1,0 +1,481 @@
+@import "https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap";
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+a {
+  text-decoration: none;
+
+  /* &:hover {
+        color: orange;
+        text-transform: uppercase;
+    } */
+}
+
+.container {
+  max-width: 70%;
+  margin: 0 auto;
+
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    height: 40px;
+
+
+    .header__title {
+      font-size: 20px;
+      color: #8200DB;
+    }
+
+    .header__search {
+      border-color: #8200DB;
+      border-width: 1px;
+      border-radius: 5px;
+      width: 40%;
+      height: 60%;
+      padding: 2px;
+      background-image: url(../assets/images/buscar.png);
+      background-size: 20px;
+      background-repeat: no-repeat;
+      background-position: 2%;
+      padding-left: 35px;
+
+      &:focus {
+        box-shadow: 3px 5px 5px rgba(139, 136, 136, 0.5);
+      }
+
+      /* &::placeholder {
+                margin-left: 0px;
+            } */
+    }
+
+    .header__divSignup {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+
+      .header__divSignup__signup {
+        background-color: transparent;
+        color: #8200DB;
+        padding: 5px;
+        font-size: 12px;
+        border-radius: 7px;
+        border-color: #8200DB;
+        border-width: 1px;
+        width: 120px;
+        height: 30px;
+        background-image: url(../assets/images/perfil.png);
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-size: 20px;
+        background-position: 3%;
+        padding-left: 30px;
+
+        &:hover {
+          background-color: #a5799e0c;
+        }
+      }
+
+      .header__divSignup__imgShoppingCart {
+        width: 15px;
+        height: 15px;
+      }
+    }
+  }
+
+}
+
+.background {
+  background-color: #F6F9FC;
+
+  .container__banner {
+    background-color: #E6E9FE;
+    height: 40px;
+    max-width: 100%;
+    padding-bottom: 11px;
+    box-shadow: 0px 3px rgba(226, 217, 217, 0.5) inset;
+
+    .banner__text {
+      max-width: 70%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      background-image: url(../assets/images/bolsas-de-compra.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-size: 15px;
+      background-position: 3%;
+      padding-left: 30px;
+    }
+
+    .banner__text__text {
+      font-size: 0.65rem;
+      margin-left: 15px;
+      color: oklch(.496 .265 301.924);
+    }
+
+    .banner__text__a {
+      color: oklch(.496 .265 301.924);
+      font-weight: bold;
+    }
+
+    .banner__text__button {
+      border: none;
+      background-color: transparent;
+      font-size: 0.65rem;
+      color: oklch(.496 .265 301.924);
+      font-weight: bold;
+      width: 90px;
+      height: 30px;
+      border-radius: 7px;
+
+      &:hover {
+        background-color: #ffe3f6;
+      }
+    }
+  }
+
+  .filters {
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 20px 0px;
+
+    .filters_separations {
+      max-width: 35%;
+      display: flex;
+      justify-content: space-between;
+
+
+      .categories {
+        font-size: 12px;
+        padding: 9px 0px;
+        width: 150px;
+        border-radius: 5px;
+        border-width: 1px;
+        border-color: #8200DB;
+
+        &:focus {
+          box-shadow: 3px 5px rgba(139, 136, 136, 0.5);
+        }
+      }
+    }
+  }
+
+  .card__products {
+    max-width: 70%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 44px;
+    padding-bottom: 20px;
+
+    .card__products__card {
+      max-width: 30%;
+      border-radius: 20px;
+      box-shadow: 3px 5px rgba(139, 136, 136, 0.2);
+      font-size: 12px;
+      color: #9F20FA;
+      background-color: white;
+      transition: transform 0.28s ease-in-out;
+
+      &:hover {
+        box-shadow: 3px 5px 5px 5px rgba(66, 116, 173, 0.2);
+        transform: translateY(-8px);
+      }
+
+      img {
+        height: 177px;
+        border-radius: 20px 20px 0px 0px;
+      }
+
+      .card__products__card__details {
+        padding: 30px 10px 15px 13px;
+
+        p {
+          margin-bottom: 10px;
+        }
+
+        button {
+          width: 240px;
+          height: 31px;
+          padding: 7px 14px;
+          background-color: #1e1b4b;
+          color: white;
+          border-radius: 10px;
+          transition: background-color 0.28s ease-in-out;
+
+          &:hover {
+            background-color: rgb(195, 221, 245);
+            color: #1e1b4b;
+            font-weight: bolder;
+          }
+        }
+      }
+    }
+  }
+}
+
+.container__footer {
+  background: linear-gradient(to right, rgba(73, 0, 73, 0.952), rgba(3, 6, 150, 0.945));
+  height: 100%;
+  max-width: 100%;
+
+  .banner__footer {
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+    margin: 0 auto;
+    padding: 40px 0px;
+
+    .banner__footer__info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+
+      .banner__footer__info__info {
+        max-width: 40%;
+
+        .banner__footer__info__info--techplanet {
+          color: cyan;
+          margin-bottom: 20px;
+        }
+
+        .banner__footer__info__info--p {
+          font-size: 12px;
+          color: cyan;
+        }
+
+        .banner__footer__info__info__social {
+          padding-top: 20px;
+
+          .social__links {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            gap: 10px;
+
+            a {
+              display: flex;
+              position: relative;
+              background-color: rgba(65, 54, 54, 0.190);
+              width: 44px;
+              height: 44px;
+              border-radius: 50%;
+
+
+              &:hover {
+                background-color: cyan;
+              }
+
+              .team__social__icon {
+                position: absolute;
+                top: 28%;
+                left: 28%;
+                fill: white;
+
+                &:hover {
+                  fill: black
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .banner__footer__info__links {
+
+        .banner__footer__info__link--link {
+          color: cyan;
+          margin-bottom: 20px;
+        }
+
+        .banner__footer__info__links--list {
+          list-style: none;
+          font-size: 12px;
+          color: cyan;
+
+          .banner__footer__info__links--list--li {
+            margin-bottom: 8px;
+          }
+        }
+      }
+
+      .banner__footer__info__customer {
+        .banner__footer__info__customer--customer {
+          color: cyan;
+          margin-bottom: 20px;
+        }
+
+        .banner__footer__info__customer--list {
+          list-style: none;
+          font-size: 12px;
+          color: cyan;
+
+          .banner__footer__info__customer--list--li {
+            margin-bottom: 8px;
+          }
+        }
+      }
+    }
+
+    .banner__footer__address {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0px;
+
+      .banner__footer__address__email {
+
+        .banner__footer__address__email--email {
+          font-size: 12px;
+          color: cyan;
+        }
+
+        .banner__footer__address__email--configEmail {
+          font-size: 12px;
+          color: aliceblue;
+        }
+      }
+
+      .banner__footer__address__phone {
+
+        .banner__footer__address__phone--phone {
+          font-size: 12px;
+          color: cyan;
+        }
+
+        .banner__footer__address__phone--number {
+          font-size: 12px;
+          color: aliceblue;
+        }
+      }
+
+      .banner__footer__address__address {
+        .banner__footer__address__address--address {
+          font-size: 12px;
+          color: cyan;
+        }
+
+        .banner__footer__address__address--direction {
+          font-size: 12px;
+          color: aliceblue;
+
+        }
+      }
+
+      .banner__footer__address__email {
+
+        .banner__footer__address__email--email {
+          font-size: 12px;
+          color: cyan;
+        }
+
+        .banner__footer__address__email--configEmail {
+          font-size: 12px;
+          color: aliceblue;
+        }
+      }
+    }
+
+    .banner__footer__copyTerms {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: cyan;
+
+
+      .banner__footer__copyTerms__terms {
+        display: flex;
+        gap: 20px;
+      }
+    }
+  }
+}
+
+/* login css */
+.page__login {
+  display: flex;
+
+  .page__login__sideLeft {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100vh;
+    background: linear-gradient(to right, rgba(73, 0, 73, 0.952), rgba(3, 6, 150, 0.945));
+    color: cyan;
+  }
+
+  .page__login__sideRight {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100vh;
+
+    .page__login__sideRight__container {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 40%;
+      background-color: #F6F9FC;
+      border-radius: 12px;
+      padding: 60px 30px;
+      box-shadow: 3px 5px 5px 5px rgba(66, 116, 173, 0.2);
+
+      .page__login__sideRight__container--close {
+        position: absolute;
+        top: 10px;
+        right: 25px;
+        font-size: 12px;
+        padding: 5px;
+
+        &:hover {
+          background-color: #ffe3f6;
+          border-radius: 11px;
+          padding: 5px;
+        }
+      }
+    }
+  }
+}
+
+.error {
+  color: rgb(255, 81, 81);
+}
+
+.escondido {
+  display: none;
+}
+
+.form-container {
+  width: 500px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 50px
+}
